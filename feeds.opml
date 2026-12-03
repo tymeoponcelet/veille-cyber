@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<opml version="1.0">
+    <head>
+        <title>Tyméo subscriptions in feedly Cloud</title>
+    </head>
+    <body>
+        <outline text="1. Prioritaire - a lire en premier" title="1. Prioritaire - a lire en premier">
+            <outline type="rss" text="IT-Connect - Actu Cybersecurite" title="IT-Connect - Actu Cybersecurite" xmlUrl="https://www.it-connect.fr/feed/" htmlUrl="https://www.it-connect.fr"/>
+            <outline type="rss" text="The Hacker News" title="The Hacker News" xmlUrl="https://feeds.feedburner.com/TheHackersNews" htmlUrl="https://thehackernews.com"/>
+            <outline type="rss" text="BleepingComputer" title="BleepingComputer" xmlUrl="https://www.bleepingcomputer.com/feed/" htmlUrl="https://www.bleepingcomputer.com/"/>
+            <outline type="rss" text="Cybermalveillance.gouv.fr - Flux complet" title="Cybermalveillance.gouv.fr - Flux complet" xmlUrl="https://www.cybermalveillance.gouv.fr/feed/atom-flux-complet"/>
+            <outline type="rss" text="CERT-FR - Alertes" title="CERT-FR - Alertes" xmlUrl="https://www.cert.ssi.gouv.fr/alerte/feed/" htmlUrl="https://www.cert.ssi.gouv.fr/alerte/"/>
+        </outline>
+        <outline text="2. Complement - a parcourir 1-2x par semaine" title="2. Complement - a parcourir 1-2x par semaine">
+            <outline type="rss" text="Korben" title="Korben" xmlUrl="https://korben.info/feed" htmlUrl="https://korben.info"/>
+            <outline type="rss" text="ZATAZ" title="ZATAZ" xmlUrl="https://www.zataz.com/feed/" htmlUrl="https://www.zataz.com"/>
+            <outline type="rss" text="Krebs on Security" title="Krebs on Security" xmlUrl="https://krebsonsecurity.com/feed/" htmlUrl="https://krebsonsecurity.com"/>
+            <outline type="rss" text="CERT-FR - Actualites" title="CERT-FR - Actualites" xmlUrl="https://www.cert.ssi.gouv.fr/actualite/feed/" htmlUrl="https://www.cert.ssi.gouv.fr/actualite/"/>
+            <outline type="rss" text="LeMagIT" title="LeMagIT" xmlUrl="https://www.lemagit.fr/rss/ContentSyndication.xml" htmlUrl="https://www.lemagit.fr/"/>
+        </outline>
+        <outline text="3. En fond - au cas par cas selon le sujet" title="3. En fond - au cas par cas selon le sujet">
+            <outline type="rss" text="SecurityWeek" title="SecurityWeek" xmlUrl="https://www.securityweek.com/feed/" htmlUrl="https://www.securityweek.com/"/>
+            <outline type="rss" text="Dark Reading" title="Dark Reading" xmlUrl="https://www.darkreading.com/rss.xml" htmlUrl="https://www.darkreading.com"/>
+            <outline type="rss" text="Graham Cluley" title="Graham Cluley" xmlUrl="https://www.grahamcluley.com/feed/" htmlUrl="https://grahamcluley.com"/>
+            <outline type="rss" text="Numerama - Cyberguerre / Cybercriminalite" title="Numerama - Cyberguerre / Cybercriminalite" xmlUrl="https://www.numerama.com/cyberguerre/cybercriminalite/feed/" htmlUrl="https://www.numerama.com/cyberguerre/cybercriminalite/"/>
+            <outline type="rss" text="Le Monde Informatique - Securite" title="Le Monde Informatique - Securite" xmlUrl="https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml" htmlUrl="https://www.lemondeinformatique.fr/cybersecurite-conformite"/>
+            <outline type="rss" text="Cybermalveillance.gouv.fr - Alertes" title="Cybermalveillance.gouv.fr - Alertes" xmlUrl="https://www.cybermalveillance.gouv.fr/feed/atom-flux-alertes"/>
+            <outline type="rss" text="WeLiveSecurity (ESET)" title="WeLiveSecurity (ESET)" xmlUrl="https://www.welivesecurity.com/feed/" htmlUrl="https://www.welivesecurity.com"/>
+            <outline type="rss" text="CERT-FR - Avis" title="CERT-FR - Avis" xmlUrl="https://www.cert.ssi.gouv.fr/avis/feed/" htmlUrl="https://www.cert.ssi.gouv.fr/avis/"/>
+            <outline type="rss" text="CISA - Advisories" title="CISA - Advisories" xmlUrl="https://www.cisa.gov/cybersecurity-advisories/all.xml" htmlUrl="https://www.cisa.gov/news-events/cybersecurity-advisories"/>
+            <outline type="rss" text="SANS Internet Storm Center" title="SANS Internet Storm Center" xmlUrl="https://isc.sans.edu/rssfeed.xml" htmlUrl="https://isc.sans.edu/"/>
+        </outline>
+        <outline text="4. Reseau" title="4. Reseau">
+            <outline type="rss" text="Cloudflare Blog" title="Cloudflare Blog" xmlUrl="https://blog.cloudflare.com/rss/" htmlUrl="https://blog.cloudflare.com/"/>
+            <outline type="rss" text="APNIC Blog" title="APNIC Blog" xmlUrl="https://blog.apnic.net/feed/" htmlUrl="https://blog.apnic.net/"/>
+        </outline>
+    </body>
+</opml>

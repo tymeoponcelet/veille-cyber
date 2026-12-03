@@ -1,0 +1,8 @@
+# Système
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Éditeur
+.vscode/
+.idea/

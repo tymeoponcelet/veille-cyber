@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Veille cyber & réseaux</title>
+  <meta name="description" content="L'actualité cybersécurité et réseaux, regroupée depuis des flux RSS et mise à jour toutes les heures.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>try { if (JSON.parse(localStorage.getItem("veille:theme")) === "clair") document.documentElement.dataset.theme = "clair"; } catch (e) {}</script>
+</head>
+<body data-page="fil">
+  <header id="entete"></header>
+
+  <main class="conteneur mise-en-page">
+    <aside class="barre" id="barre" aria-label="Filtres">
+      <label class="recherche">
+        <span>Rechercher</span>
+        <input id="recherche" type="search" placeholder="CVE, Fortinet, DNS…" autocomplete="off">
+      </label>
+
+      <ul class="filtres" id="vues" aria-label="Affichage"></ul>
+
+      <h2>Dossiers</h2>
+      <ul class="filtres" id="dossiers"></ul>
+
+      <details class="sources-barre" id="sources-barre">
+        <summary>Sources</summary>
+        <ul class="filtres" id="liste-sources"></ul>
+      </details>
+    </aside>
+
+    <div class="principal">
+      <div class="tete-fil">
+        <h1 id="titre-vue">Toute l'actualité</h1>
+        <p id="compte" aria-live="polite"></p>
+      </div>
+      <div id="fil"></div>
+      <button type="button" class="plus" id="plus" hidden></button>
+    </div>
+  </main>
+
+  <script src="assets/js/config.js"></script>
+  <script src="data/actus.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    if (window.matchMedia("(min-width: 900px)").matches) document.getElementById("sources-barre").open = true;
+  </script>
+</body>
+</html>

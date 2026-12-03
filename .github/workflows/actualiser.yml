@@ -1,0 +1,55 @@
+# Récupère les flux RSS toutes les heures et publie le site sur GitHub Pages.
+# Prérequis : Settings → Pages → Source : « GitHub Actions ».
+name: Actualiser les flux et publier
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # toutes les heures (à hh:17, heure UTC)
+  workflow_dispatch:         # bouton « Run workflow » pour actualiser à la main
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  construire:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      # Garde en mémoire les images déjà trouvées d'une actualisation à l'autre
+      - uses: actions/cache@v6
+        with:
+          path: data/cache-images.json
+          key: images-${{ github.run_id }}
+          restore-keys: images-
+
+      - name: Récupérer les flux RSS
+        run: node scripts/actualiser.mjs
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: .
+
+  publier:
+    needs: construire
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
+      - id: deploiement
+        uses: actions/deploy-pages@v5
